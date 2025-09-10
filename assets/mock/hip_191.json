@@ -1,0 +1,43 @@
+{
+  "pedigree": {
+    "sire": "Into Mischief",
+    "dam": "Midnight Lucky",
+    "damSire": "Midnight Lute",
+    "siblings": [
+      {
+        "name": "Practical Joke",
+        "achievement": "G1 Winner, $1.7M Earnings"
+      },
+      {
+        "name": "Vexatious",
+        "achievement": "G3 Winner, $850K Earnings"
+      },
+      {
+        "name": "Audible",
+        "achievement": "G1 Winner, $1.3M Earnings"
+      }
+    ]
+  },
+  "crossStats": {
+    "stakesWinners": 12,
+    "stakesHorses": 28,
+    "winners": 156,
+    "starters": 214
+  },
+  "roi": {
+    "avgSalesPrice": "$385,000",
+    "avgEarnings": "$892,000",
+    "roi": "2.3x"
+  },
+  "vet": {
+    "date": "2025-08-15",
+    "repository": "Rood & Riddle Equine Hospital",
+    "notes": [
+      "Clean radiographs of all four limbs",
+      "No significant findings in upper respiratory scope",
+      "Heart rate and rhythm normal",
+      "Minor OCD fragment in left hock - non-surgical",
+      "Overall excellent veterinary report"
+    ]
+  }
+}
